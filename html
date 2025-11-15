@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Argos Data - Inteligencia Económica</title>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 650px;
+            margin: 40px;
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+            text-align: center;
+        }
+        header h1 {
+            color: #1a237e; /* Un azul oscuro, profesional */
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.25rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .features {
+            text-align: left;
+            margin: 40px 0;
+            padding-left: 20px;
+        }
+        .features h2 {
+            text-align: center;
+            color: #1a237e;
+        }
+        .features ul {
+            list-style-type: '✅'; /* Emojis como bullets */
+            padding-left: 20px;
+        }
+        .features li {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            padding-left: 10px;
+        }
+        .cta {
+            background-color: #f0f4ff;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px dashed #c9d6ff;
+        }
+        .cta h2 {
+            margin-top: 0;
+            color: #1a237e;
+        }
+        .cta p {
+            font-size: 1rem;
+            color: #444;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        input[type="email"] {
+            padding: 15px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+        }
+        button {
+            padding: 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #3949ab; /* Azul más vibrante */
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #1a237e;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇦🇷 Argos Data</h1>
+            <p>Dejá de reaccionar tarde. Anticipate a la economía argentina.</p>
+        </header>
+
+        <main>
+            <div class="features">
+                <h2>¿Qué es Argos Data?</h2>
+                <p style="text-align: center;">Una plataforma de inteligencia económica que unifica los datos que importan (BCRA, INDEC, Mercados) y te avisa *antes* de que sea noticia.</p>
+                <ul>
+                    <li><strong>Dashboards en tiempo real:</strong> Riesgo País, Reservas, Balanza Comercial y más.</li>
+                    <li><strong>Alertas Instantáneas:</strong> Recibí un email si el Riesgo País supera los 1500 puntos.</li>
+                    <li><strong>Reportes Sectoriales:</strong> Análisis del acuerdo con EEUU y su impacto en tu industria.</li>
+                </ul>
+            </div>
+
+            <div class="cta">
+                <h2>Solicitá tu acceso a la Beta Privada</h2>
+                <p>Estamos lanzando. Dejanos tu email y sé el primero en probar la herramienta (y darnos tu opinión).</p>
+                
+                <form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLScEr8CoQuHCiDkpGjaUw5ljsTt7niKcVK6tR7fFdSu00LNteg/formResponse" method="POST" target="_blank">
+                    <input 
+                        type="email" 
+                        name="entry.2037181878" 
+                        placeholder="tu-email@empresa.com" 
+                        required>
+                    
+                    <button type="submit">Pedir Acceso Beta</button>
+                </form>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2025 Argos Data - Un proyecto en validación.</p>
+        </footer>
+    </div>
+</body>
+</html>
